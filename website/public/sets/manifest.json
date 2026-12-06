@@ -641,7 +641,17 @@
         "url": "https://www.draftomen.com/card-data/neo.json.gz"
       },
       "name": "Kamigawa: Neon Dynasty",
-      "profiles": {}
+      "profiles": {
+        "premierdraft": {
+          "maturity": "early"
+        },
+        "quickdraft": {
+          "maturity": "early"
+        },
+        "traddraft": {
+          "maturity": "early"
+        }
+      }
     },
     "one": {
       "augmented": null,
@@ -651,7 +661,17 @@
         "url": "https://www.draftomen.com/card-data/one.json.gz"
       },
       "name": "Phyrexia: All Will Be One",
-      "profiles": {}
+      "profiles": {
+        "premierdraft": {
+          "maturity": "early"
+        },
+        "quickdraft": {
+          "maturity": "early"
+        },
+        "traddraft": {
+          "maturity": "early"
+        }
+      }
     },
     "otj": {
       "augmented": null,
